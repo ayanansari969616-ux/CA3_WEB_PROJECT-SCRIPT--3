@@ -1,0 +1,2 @@
+# CA3_WEB_PROJECT-SCRIPT--3
+&lt;header>     &lt;nav>         &lt;ul>             &lt;li>&lt;a href="#home">Home&lt;/a>&lt;/li>             &lt;li>&lt;a href="#about">About&lt;/a>&lt;/li>             &lt;li>&lt;a href="#services">Services&lt;/a>&lt;/li>             &lt;li>&lt;a href="#contact">Contact&lt;/a>&lt;/li>         &lt;/ul>     &lt;/nav> &lt;/header>  &lt;main>     &lt;h2>Welcome to the Site&lt;/h2>     &lt;p>Content goes here...&lt;/p> &lt;/main>
